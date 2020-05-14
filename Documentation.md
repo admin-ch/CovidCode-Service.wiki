@@ -40,6 +40,6 @@ The CovidCode-Service provides two REST API-Endpoints:
 <code>/v1/onset</code> verifies the authorization code. It queries the database and checks for existence. For security reasons it is only possible to use the verification request for a specific code once. Therefore, on subsequent requests the same code will be invalid.
 
 #
-**Technical system view**
+**Technical Systems View**
 
 ![pts-app2](https://user-images.githubusercontent.com/65292624/81917352-5da6b300-95d5-11ea-93c0-a76a97c4f163.png)
