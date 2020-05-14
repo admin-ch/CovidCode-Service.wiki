@@ -42,4 +42,4 @@ The CovidCode-Service provides two REST API-Endpoints:
 
 <code>/v1/authcode</code> generates a 12-digit authorization code with the symptom date as input. To notify other affected users, the PT-App user has to enter the code in the app. Then the system verifies the code and on success immediately sends notification messages.
 
-<code>/v1/onset</code> verifies the authorization code. It queries the database and checks for existence. For security reasons it is only possible to use the verification request for a specific code once. Therefore, on subsequent requests the code will be invalid.
+<code>/v1/onset</code> verifies the authorization code. It queries the database and checks for existence. For security reasons it is only possible to use the verification request for a specific code once. Therefore, on subsequent requests the same code will be invalid.
