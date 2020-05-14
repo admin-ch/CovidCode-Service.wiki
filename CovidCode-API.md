@@ -1,10 +1,8 @@
 Welcome to the CovidCode-Service wiki!
 
-# **CovidCode API**
+# **Documentation**
 
-## **Documentation**
-
-### Technical Description
+## Technical Description
 #
 **Introduction**
 
