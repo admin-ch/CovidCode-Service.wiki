@@ -40,6 +40,28 @@ The CovidCode-Service provides two REST API-Endpoints:
 <code>/v1/onset</code> verifies the authorization code. It queries the database and checks for existence. For security reasons it is only possible to use the verification request for a specific code once. Therefore, on subsequent requests the same code will be invalid.
 
 #
+**Example Requests**
+###### Authorization code generation:
+<blockquote>
+ POST /v1/authcode HTTP/1.1<br>
+ Host: localhost:8113<br>
+ Content-Type: application/json<br>
+ Authorization: Bearer <i>jwt-token</i><br><br>
+ Body:<br>
+ <code>{ "onsetDate": "2020-01-01" }</code>
+</blockquote>
+
+###### Authorization code verification:
+<blockquote>
+ POST /v1/onset HTTP/1.1<br>
+ Host: localhost:8113<br>
+ Content-Type: application/json<br>
+ Authorization: Bearer <i>jwt-token</i><br><br>
+ Body:<br>
+ <code>{ "authorizationCode":"123456545654" }</code>
+</blockquote>
+
+#
 **Technical Systems View**
 
 ![pts-app2](https://user-images.githubusercontent.com/65292624/81917352-5da6b300-95d5-11ea-93c0-a76a97c4f163.png)
