@@ -61,6 +61,7 @@ The CovidCode-Service provides two REST API-Endpoints:
  <code>{ "authorizationCode":"123456545654" }</code>
 </blockquote>
 
+* Note: <i>jwt-token</i> is a placeholder for a valid jwt format.
 #
 **Technical Systems View**
 
