@@ -56,7 +56,6 @@ The CovidCode-Service provides two REST API-Endpoints:
  POST /v1/onset HTTP/1.1<br>
  Host: localhost:8113<br>
  Content-Type: application/json<br>
- Authorization: Bearer <i>jwt-token</i><br><br>
  Body:<br>
  <code>{ "authorizationCode":"123456545654" }</code>
 </blockquote>
